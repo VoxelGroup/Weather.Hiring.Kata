@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hiring.Kata.Api", "Hiring.Kata.Api\Hiring.Kata.Api.csproj", "{2EDCBDA5-439B-47BA-9419-EE69BAA8ACC0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hiring.Kata.Api.Tests", "Hiring.Kata.Api.Tests\Hiring.Kata.Api.Tests.csproj", "{46C91CAA-5EE8-4211-9FFE-1688217B1FD0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2EDCBDA5-439B-47BA-9419-EE69BAA8ACC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EDCBDA5-439B-47BA-9419-EE69BAA8ACC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EDCBDA5-439B-47BA-9419-EE69BAA8ACC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EDCBDA5-439B-47BA-9419-EE69BAA8ACC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46C91CAA-5EE8-4211-9FFE-1688217B1FD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46C91CAA-5EE8-4211-9FFE-1688217B1FD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46C91CAA-5EE8-4211-9FFE-1688217B1FD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46C91CAA-5EE8-4211-9FFE-1688217B1FD0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
